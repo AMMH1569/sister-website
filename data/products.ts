@@ -20,7 +20,7 @@ export type Product = {
   productType: string;
 };
 
-const productBaseUrl = "https://lishoudistributorph.com";
+const productBaseUrl = "https://www.lishoudistributonph.com";
 
 export const products: Product[] = [
   {
