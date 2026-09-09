@@ -5,12 +5,6 @@ import { ProductCard } from "@/components/product-card";
 import { SectionHeading } from "@/components/section-heading";
 import { products } from "@/data/products";
 
-const featureHighlights = [
-  "Premium product information",
-  "Ingredient and formulation detail",
-  "Support and contact guidance",
-];
-
 export default function HomePage() {
   return (
     <main>
@@ -20,13 +14,24 @@ export default function HomePage() {
             <p className="text-xs font-semibold uppercase tracking-[0.24em] text-slate-500">
               Trusted product information
             </p>
-            <h1 className="mt-5 max-w-xl text-4xl font-semibold tracking-tight text-slate-900 md:text-5xl lg:text-6xl">
-              Premium Lishou product information for healthier everyday routines.
-            </h1>
-            <p className="mt-6 max-w-xl text-lg leading-8 text-slate-600">
-              Discover the Lishou range with clear product details, formulation information, and
-              support guidance designed for modern wellness consumers.
-            </p>
+            <div className="mt-6 max-w-2xl space-y-6 text-sm leading-7 text-slate-600 sm:text-base sm:leading-8">
+              <p>
+                Since 2010, Lishou has been offering dietary supplement products with three unique
+                formulations: Lishou Sunflower, Lishou Pink, and Lishou Blue. Each product features
+                its own combination of ingredients and product focus. Designed to complement
+                different slimming, wellness, and beauty-focused preferences, Lishou products are
+                distributed internationally and have reached customers in countries around the
+                world.
+              </p>
+              <p>
+                Every batch of our products is third-party tested for ingredient identity and
+                manufactured in the Philippines under FDA-registered, GMP-compliant standards. We
+                value transparency, product quality and customer privacy. We do not sell customer
+                data or use advertising pixels, and we offer a 30-day money-back guarantee with no
+                return required. Our customer support team is available Monday-Friday and aims to
+                respond to inquiries within one business day.
+              </p>
+            </div>
 
             <div className="mt-8 flex flex-wrap gap-4">
               <Link
@@ -42,14 +47,6 @@ export default function HomePage() {
                 Contact us
               </Link>
             </div>
-
-            <ul className="mt-8 flex flex-wrap gap-2.5 text-sm text-slate-600 sm:gap-4">
-              {featureHighlights.map((item) => (
-                <li key={item} className="rounded-full border border-slate-200 bg-white/80 px-3 py-1.5">
-                  {item}
-                </li>
-              ))}
-            </ul>
           </div>
 
           <div className="relative flex items-center justify-center">
