@@ -21,7 +21,7 @@ export default function FaqPage() {
         {faqItems.map((item) => (
           <div key={item.question} className="rounded-[22px] border border-slate-200 bg-white p-6 shadow-sm">
             <h3 className="text-xl font-semibold text-slate-900">{item.question}</h3>
-            <p className="mt-3 text-base leading-7 text-slate-600">{item.answer}</p>
+            <p className="mt-3 whitespace-pre-line text-base leading-7 text-slate-600">{item.answer}</p>
           </div>
         ))}
       </div>
