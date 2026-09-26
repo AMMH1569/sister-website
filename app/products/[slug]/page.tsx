@@ -4,7 +4,6 @@ import { notFound } from "next/navigation";
 
 import { ImageGallery } from "@/components/image-gallery";
 import { ProductCard } from "@/components/product-card";
-import { QRCodeSection } from "@/components/qr-code-section";
 import { formatPrice, productIndex, products } from "@/data/products";
 
 export async function generateStaticParams() {
@@ -159,16 +158,6 @@ export default async function ProductDetailPage({
           <p className="mt-4 text-base leading-7 text-slate-600">{product.possibleSideEffects}</p>
         </div>
       </section>
-
-      {product.qrCodeUrl ? (
-        <div className="mt-16">
-          <QRCodeSection
-            title={`${product.name}`}
-            subtitle="Scan this QR code to view product details, ingredients, usage information, precautions, and other product information."
-            value={product.qrCodeUrl}
-          />
-        </div>
-      ) : null}
 
       {product.importantInformation ? (
         <section className="mt-16 rounded-[28px] border border-amber-200 bg-amber-50 p-6">

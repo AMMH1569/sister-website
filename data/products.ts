@@ -15,12 +15,9 @@ export type Product = {
   possibleSideEffects: string;
   importantInformation?: string;
   productImage: string;
-  qrCodeUrl: string;
   accent: "sunflower" | "pink" | "blue";
   productType: string;
 };
-
-const productBaseUrl = "https://www.lishoudistributonph.com";
 
 export const products: Product[] = [
   {
@@ -60,7 +57,6 @@ export const products: Product[] = [
     importantInformation:
       "Lishou Blue is a dietary supplement, not a medicine. It is not intended to diagnose, treat, cure, or prevent any disease. The 8–15 lbs weight-loss range is a claimed range and individual results may vary depending on diet, lifestyle, body composition, and other individual factors.",
     productImage: "/images/products/blue-butterfly-front-back.png",
-    qrCodeUrl: `${productBaseUrl}/products/blue-butterfly`,
     accent: "blue",
     productType: "Dietary Supplement",
   },
@@ -108,7 +104,6 @@ export const products: Product[] = [
     importantInformation:
       "Lishou Pink is a dietary supplement, not a medicine. Individual results may vary. Always follow the recommended dosage and directions stated on the original product packaging.",
     productImage: "/images/products/pink-butterfly-front-back.png",
-    qrCodeUrl: `${productBaseUrl}/products/pink-butterfly`,
     accent: "pink",
     productType: "Dietary Supplement",
   },
@@ -154,9 +149,8 @@ export const products: Product[] = [
     possibleSideEffects:
       "Dizziness, stomach discomfort, nausea, diarrhea, or increased heart rate may occur, particularly in sensitive individuals or people with heart conditions.",
     importantInformation:
-      "Always follow the recommended dosage and directions stated on the original product packaging.",
+      "Always follow the recommended dosage and directions stated on the original product packaging or as advised by our authorized representative. If you experience any discomfort or adverse reaction, discontinue use immediately.",
     productImage: "/images/products/sunflower-front-back.png",
-    qrCodeUrl: `${productBaseUrl}/products/sunflower`,
     accent: "sunflower",
     productType: "Dietary Supplement",
   },
